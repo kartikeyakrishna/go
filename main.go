@@ -11,6 +11,6 @@ func helloHandler(w http.ResponseWriter, r *http.Request) {
 
 func main() {
 	http.HandleFunc("/", helloHandler)
-	fmt.Println("Server starting on port 8080...")
-	http.ListenAndServe(":8080", nil)
+	fmt.Println("Server starting on port 9090...")
+	http.ListenAndServe(":9090", nil)
 }
